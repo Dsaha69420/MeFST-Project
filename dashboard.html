@@ -1,0 +1,128 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MeFST - Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light py-2">
+    <div class="container-fluid px-3">
+      <a class="navbar-brand" href="#">MeFST</a>
+      <div class="ms-auto d-flex align-items-center gap-3">
+        <a class="nav-link d-flex align-items-center gap-1" href="#"><i class="bi bi-house-door"></i><span>Home</span></a>
+        <a class="nav-link d-flex align-items-center gap-1" href="#"><i class="bi bi-search"></i><span>Search</span></a>
+        <a class="nav-link d-flex align-items-center gap-1" href="#"><i class="bi bi-folder2-open"></i><span>Browse Studies</span></a>
+        <a class="nav-link active d-flex align-items-center gap-1" href="#"><i class="bi bi-person"></i><span>Profile</span></a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container-fluid px-4 py-4">
+    <div class="dashboard-title">My Dashboard</div>
+    <div class="dashboard-subtitle mb-4">Manage your saved work and track your research activity</div>
+
+    <div class="row g-3">
+      <div class="col-lg-3">
+        <div class="side-card mb-3">
+          <div class="d-flex justify-content-between align-items-start mb-3">
+            <div class="d-flex gap-3">
+              <div class="profile-avatar"><i class="bi bi-person"></i></div>
+              <div>
+                <div style="font-size:13px;font-weight:700;">Dr. Rob Kulathinal</div>
+                <div style="font-size:12px;color:#6b7280;">Professor</div>
+              </div>
+            </div>
+            <i class="bi bi-pencil text-primary"></i>
+          </div>
+
+          <div class="meta-label">Institution</div>
+          <div class="meta-value">Temple University</div>
+
+          <div class="meta-label">Email</div>
+          <div class="meta-value">robkulathinal@temple.edu</div>
+        </div>
+
+        <div class="side-card">
+          <div style="font-size:13px;font-weight:700;" class="mb-3"><i class="bi bi-bell me-2"></i>Notifications</div>
+          <div class="check-line"><input type="checkbox" checked class="form-check-input me-2">New datasets matching saved searches</div>
+          <div class="check-line"><input type="checkbox" class="form-check-input me-2">Updates to saved search results</div>
+          <div class="check-line mb-0"><input type="checkbox" checked class="form-check-input me-2">Weekly activity digest</div>
+        </div>
+      </div>
+
+      <div class="col-lg-9">
+        <div class="tab-shell">
+          <div class="tab-top d-flex align-items-center">
+            <a class="tab-link active" href="#"><i class="bi bi-search"></i> Saved Searches</a>
+            <a class="tab-link" href="#"><i class="bi bi-database"></i> Saved Datasets</a>
+            <a class="tab-link" href="#"><i class="bi bi-clock"></i> Recent Activity</a>
+            <a class="tab-link" href="#"><i class="bi bi-download"></i> Export History</a>
+          </div>
+
+          <div class="results-count d-flex justify-content-between align-items-center">
+            <span>4 saved</span>
+            <input class="small-box" style="width:110px;" />
+          </div>
+
+          <div class="saved-row d-flex justify-content-between gap-3">
+            <div>
+              <div class="saved-title">APOE variants in EUR-AFR <span class="badge-mini badge-gene">Gene</span></div>
+              <div class="saved-meta">Gene: APOE &nbsp;&nbsp; Population: EUR-AFR &nbsp;&nbsp; • &nbsp;&nbsp; Saved: 4/4/2026</div>
+              <div class="saved-notes">⌄ Show notes</div>
+            </div>
+            <div class="d-flex align-items-start gap-2">
+              <button class="run-btn"><i class="bi bi-play-fill"></i> Re-run</button>
+              <button class="icon-btn"><i class="bi bi-pencil"></i></button>
+              <button class="icon-btn"><i class="bi bi-trash"></i></button>
+            </div>
+          </div>
+
+          <div class="saved-row d-flex justify-content-between gap-3">
+            <div>
+              <div class="saved-title">rs429358 methylation links <span class="badge-mini badge-snp">SNP</span></div>
+              <div class="saved-meta">SNP: rs429358 &nbsp;&nbsp; • &nbsp;&nbsp; Saved: 4/2/2026</div>
+              <div class="saved-notes">⌄ Show notes</div>
+            </div>
+            <div class="d-flex align-items-start gap-2">
+              <button class="run-btn"><i class="bi bi-play-fill"></i> Re-run</button>
+              <button class="icon-btn"><i class="bi bi-pencil"></i></button>
+              <button class="icon-btn"><i class="bi bi-trash"></i></button>
+            </div>
+          </div>
+
+          <div class="saved-row d-flex justify-content-between gap-3">
+            <div>
+              <div class="saved-title">Chr19 region scan <span class="badge-mini badge-region">Region</span></div>
+              <div class="saved-meta">Region: chr19:45,409,011-45,412,650 &nbsp;&nbsp; • &nbsp;&nbsp; Saved: 3/27/2026</div>
+              <div class="saved-notes">⌄ Show notes</div>
+            </div>
+            <div class="d-flex align-items-start gap-2">
+              <button class="run-btn"><i class="bi bi-play-fill"></i> Re-run</button>
+              <button class="icon-btn"><i class="bi bi-pencil"></i></button>
+              <button class="icon-btn"><i class="bi bi-trash"></i></button>
+            </div>
+          </div>
+
+          <div class="saved-row d-flex justify-content-between gap-3">
+            <div>
+              <div class="saved-title">BRCA1 EAS-EUR comparison <span class="badge-mini badge-gene">Gene</span></div>
+              <div class="saved-meta">Gene: BRCA1 &nbsp;&nbsp; Population: EAS-EUR &nbsp;&nbsp; • &nbsp;&nbsp; Saved: 3/14/2026</div>
+              <div class="saved-notes">⌄ Show notes</div>
+            </div>
+            <div class="d-flex align-items-start gap-2">
+              <button class="run-btn"><i class="bi bi-play-fill"></i> Re-run</button>
+              <button class="icon-btn"><i class="bi bi-pencil"></i></button>
+              <button class="icon-btn"><i class="bi bi-trash"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
